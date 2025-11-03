@@ -1,3 +1,76 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "main-bg",
+      "description": "Abstract neon background for the main application view",
+      "imageUrl": "https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMG5lb258ZW58MHx8fHwxNzYyMTY0MDczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract neon"
+    },
+    {
+      "id": "user-avatar",
+      "description": "Default user avatar for the user menu",
+      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "station-1",
+      "description": "Cover art for Lo-Fi Beats station",
+      "imageUrl": "https://picsum.photos/seed/station-1/400/400",
+      "imageHint": "lofi anime"
+    },
+    {
+      "id": "station-2",
+      "description": "Cover art for Synthwave Dreams station",
+      "imageUrl": "https://images.unsplash.com/photo-1693967901821-dfa5ae7bdd1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzeW50aHdhdmUlMjBjYXJ8ZW58MHx8fHwxNzYyMjA4NTIzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "synthwave car"
+    },
+    {
+      "id": "station-3",
+      "description": "Cover art for Urban Flow station",
+      "imageUrl": "https://images.unsplash.com/photo-1695551595447-d48a5e184ea5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxncmFmZml0aSUyMHdhbGx8ZW58MHx8fHwxNzYyMTk2NjY5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "graffiti wall"
+    },
+    {
+      "id": "station-4",
+      "description": "Cover art for Cyberpunk Ambience station",
+      "imageUrl": "https://images.unsplash.com/photo-1551771685-c367c9127a03?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjeWJlcnB1bmslMjBjaXR5fGVufDB8fHx8MTc2MjE4NDk3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cyberpunk city"
+    },
+    {
+      "id": "station-5",
+      "description": "Cover art for Galaxy Pop station",
+      "imageUrl": "https://images.unsplash.com/photo-1654611926276-1cdabf9bf46e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnYWxheHklMjBzdGFyc3xlbnwwfHx8fDE3NjIxMTcyNzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy stars"
+    },
+    {
+      "id": "station-6",
+      "description": "Cover art for Reggaeton Fire station",
+      "imageUrl": "https://images.unsplash.com/photo-1551523713-c1473aa01d9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzdW1tZXIlMjBiZWFjaHxlbnwwfHx8fDE3NjIxOTE5Mzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "summer beach"
+    },
+    {
+      "id": "station-7",
+      "description": "Cover art for Future Funk station",
+      "imageUrl": "https://images.unsplash.com/photo-1753091994547-216ca0052520?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyZXRybyUyMGFuaW1lfGVufDB8fHx8MTc2MjIwODUyM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "retro anime"
+    },
+    {
+      "id": "station-8",
+      "description": "Cover art for Dark Techno station",
+      "imageUrl": "https://images.unsplash.com/photo-1575668846343-63ed85b2c121?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxkYXJrJTIwY2x1YnxlbnwwfHx8fDE3NjIyMDg1MjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dark club"
+    },
+    {
+      "id": "station-9",
+      "description": "Cover art for Chill Hop Cafe station",
+      "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2ZmZWUlMjBzaG9wfGVufDB8fHx8MTc2MjE4Njk4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coffee shop"
+    },
+    {
+      "id": "station-10",
+      "description": "Cover art for Phonk Drive station",
+      "imageUrl": "https://images.unsplash.com/photo-1680177377893-272b5f9be69a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmlmdGluZyUyMGNhcnxlbnwwfHx8fDE3NjIxNTAyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "drifting car"
+    }
+  ]
 }
