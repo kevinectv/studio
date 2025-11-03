@@ -14,6 +14,7 @@ import { defaultTrack, stations, topStations, urbanaStations } from "@/lib/data"
 import { useToast } from "@/hooks/use-toast";
 import { MessageSquare, Radio, Rss, Tv } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
+import { StationFilter } from "@/components/station/station-filter";
 
 export default function RadioApp() {
   const { currentUser, isLoading } = useDiscordContext();
