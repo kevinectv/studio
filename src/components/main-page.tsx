@@ -15,6 +15,7 @@ import { useToast } from "@/hooks/use-toast";
 import { MessageSquare, Radio, Rss, Tv } from "lucide-react";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { StationFilter } from "@/components/station/station-filter";
+import Footer from "@/components/layout/footer";
 
 export default function RadioApp() {
   const { currentUser, isLoading } = useDiscordContext();
