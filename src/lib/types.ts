@@ -6,6 +6,8 @@ export interface Track {
   artist: string;
   coverArt: ImagePlaceholder;
   audioSrc: string;
+  type?: 'zeno' | 'mp3';
+  metadataUrl?: string;
 }
 
 export interface Station {

@@ -7,9 +7,15 @@
       "imageHint": "abstract neon"
     },
     {
+      "id": "main-bg-alt",
+      "description": "Alternative background provided by user",
+      "imageUrl": "/Fondo1.png",
+      "imageHint": "abstract dark"
+    },
+    {
       "id": "user-avatar",
       "description": "Default user avatar for the user menu",
-      "imageUrl": "https://images.unsplash.com/photo-1590086782792-42dd2350140d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIxODcyNzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://cdn.discordapp.com/embed/avatars/0.png",
       "imageHint": "person portrait"
     },
     {
@@ -71,6 +77,48 @@
       "description": "Cover art for Phonk Drive station",
       "imageUrl": "https://images.unsplash.com/photo-1680177377893-272b5f9be69a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkcmlmdGluZyUyMGNhcnxlbnwwfHx8fDE3NjIxNTAyMTF8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "drifting car"
+    },
+    {
+      "id": "eunice",
+      "description": "Cover for Eunice FM",
+      "imageUrl": "/covers/eunice.jpg",
+      "imageHint": "radio cover"
+    },
+    {
+      "id": "zetaurbana",
+      "description": "Cover for Zeta Urbana",
+      "imageUrl": "/covers/zetaurbana.jpg",
+      "imageHint": "radio cover"
+    },
+    {
+      "id": "FLOW_RADIO",
+      "description": "Cover for FLOW RADIO",
+      "imageUrl": "/stations/FLOW_RADIO.png",
+      "imageHint": "radio cover"
+    },
+    {
+      "id": "bannerx",
+      "description": "Cover for FH LINK RADIO",
+      "imageUrl": "/stations/bannerx.jpg",
+      "imageHint": "radio cover"
+    },
+    {
+      "id": "Los40_Urban",
+      "description": "Cover for LOS 40 Urbana",
+      "imageUrl": "/stations/Los40_Urban.jpg",
+      "imageHint": "radio cover"
+    },
+    {
+      "id": "reggaetonradio",
+      "description": "Cover for Reggaetón Hits",
+      "imageUrl": "/stations/reggaetonradio.jpg",
+      "imageHint": "radio cover"
+    },
+    {
+      "id": "Reggaeton_urbana",
+      "description": "Cover for Reggaetón Urbana",
+      "imageUrl": "/stations/Reggaetón_urbana.png",
+      "imageHint": "radio cover"
     }
   ]
 }

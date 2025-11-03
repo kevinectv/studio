@@ -1,5 +1,5 @@
-import MainPage from '@/components/main-page';
+import RadioApp from '@/components/main-page';
 
 export default function Home() {
-  return <MainPage />;
+  return <RadioApp />;
 }

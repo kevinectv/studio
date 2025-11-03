@@ -4,7 +4,15 @@ import type { Station } from './types';
 const getImage = (id: string) => {
   const img = PlaceHolderImages.find((img) => img.id === id);
   if (!img) {
-    throw new Error(`Image with id ${id} not found`);
+    // Fallback for images that might not be in the JSON yet from user code
+    const placeholder = {
+        id: id,
+        description: `Placeholder for ${id}`,
+        imageUrl: `https://picsum.photos/seed/${id}/400/400`,
+        imageHint: "placeholder"
+    };
+    PlaceHolderImages.push(placeholder);
+    return placeholder;
   }
   return img;
 };
@@ -138,6 +146,97 @@ export const stations: Station[] = [
       artist: 'Drifter',
       coverArt: getImage('station-10'),
       audioSrc: 'https://cdn.pixabay.com/download/audio/2024/04/12/audio_24e393952f.mp3',
+    },
+  },
+    {
+    id: 'gutxnkuaz38uv',
+    name: 'Eunice FM',
+    genre: 'top',
+    coverArt: getImage('eunice'),
+    track: {
+      id: 'track-eunice',
+      title: 'Eunice FM',
+      artist: 'Horrendo Status Radio',
+      coverArt: getImage('eunice'),
+      audioSrc: 'https://stream.zeno.fm/qmhf2yd9dm0uv',
+    },
+  },
+  {
+    id: 'xyz123',
+    name: 'Zeta Urbana',
+    genre: 'top',
+    coverArt: getImage('zetaurbana'),
+    track: {
+      id: 'track-zeta',
+      title: 'Zeta Urbana',
+      artist: 'Top Flow',
+      coverArt: getImage('zetaurbana'),
+      audioSrc: 'https://stream.zeno.fm/xyz123',
+    },
+  },
+  {
+    id: 'flow',
+    name: 'FLOW RADIO',
+    genre: 'urbana',
+    coverArt: getImage('FLOW_RADIO'),
+    track: {
+      id: 'track-flow',
+      title: 'FLOW RADIO',
+      artist: 'FLOW RADIO',
+      coverArt: getImage('FLOW_RADIO'),
+      audioSrc: '/.proxy/zeno/8wup8yd9dm0uv',
+    },
+  },
+  {
+    id: 'fhlink',
+    name: 'FH LINK RADIO',
+    genre: 'urbana',
+    coverArt: getImage('bannerx'),
+    track: {
+      id: 'track-fhlink',
+      title: 'FH LINK RADIO',
+      artist: 'FH LINK RADIO',
+      coverArt: getImage('bannerx'),
+      audioSrc: '/.proxy/100hits/proxy/100hitsurbano/stream',
+    },
+  },
+  {
+    id: 'urbana40',
+    name: 'LOS 40 Urbana',
+    genre: 'urbana',
+    coverArt: getImage('Los40_Urban'),
+    track: {
+      id: 'track-urbana40',
+      title: 'LOS 40 Urbana',
+      artist: 'LOS 40 Urbana',
+      coverArt: getImage('Los40_Urban'),
+      audioSrc: '/.proxy/castellon/40ur',
+    },
+  },
+  {
+    id: 'Hits',
+    name: 'Reggaetón Hits',
+    genre: 'urbana',
+    coverArt: getImage('reggaetonradio'),
+    track: {
+      id: 'track-hits',
+      title: 'Reggaetón Hits',
+      artist: 'Lo mejor del reggaetón',
+      coverArt: getImage('reggaetonradio'),
+      audioSrc: '/.proxy/zeno/g27u40mpq18uv',
+    },
+  },
+  {
+    id: 'reggaeton',
+    name: 'Reggaetón Urbana',
+    genre: 'urbana',
+    coverArt: getImage('Reggaeton_urbana'),
+    track: {
+      id: 'track-reggaeton',
+      title: 'Reggaetón Urbana',
+      artist: 'Reggaetón Urbana',
+      coverArt: getImage('Reggaeton_urbana'),
+      audioSrc: '/.proxy/reggaeton/reggaeton',
     },
   },
 ];
